@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
-
  export default function ActivityTile() {
 //   const activity = Array.from({ length: 42 }, () =>
 //     Math.floor(Math.random() * 4)
